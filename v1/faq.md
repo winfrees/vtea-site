@@ -1,4 +1,13 @@
-<h1>FAQ</h1>
+---
+title: FAQ
+parent: VTEA 1.x (Fiji)
+nav_order: 3
+permalink: /v1/faq/
+---
+
+# FAQ
+{: .no_toc }
+
 * TOC
 {:toc}
 -----
@@ -32,6 +41,8 @@ Yes.  VTEA was first released five years ago in <a href = "https://doi.org/10.16
 #### Is there a citation for VTEA?
 
 Original publication, [https://doi.org/10.1681/ASN.2016091027](https://doi.org/10.1681/ASN.2016091027).
+
+Peer-reviewed paper for version 1.0 (Winfree S, McNutt AT, Khochare S, et al. Lab Invest. 2023;103(6):100104): [https://doi.org/10.1016/j.labinv.2023.100104](https://doi.org/10.1016/j.labinv.2023.100104).
 
 Manuscript for version 1.0 on Bioarchives: [https://doi.org/10.1101/2021.12.27.474025](https://doi.org/10.1101/2021.12.27.474025).
 

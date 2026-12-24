@@ -1,4 +1,12 @@
-<h2>7-clicks from image to analysis</h2>
+---
+title: 7-click analysis
+parent: Tutorials
+grand_parent: VTEA 1.x (Fiji)
+nav_order: 1
+permalink: /v1/tutorials/7-click/
+---
+
+# 7-clicks from image to analysis
 
 <table border="0">   
        <tr><td><span style="font-weight:bold">Level</span></td><td>Introductory</td> </tr>
@@ -19,7 +27,7 @@ This short sketch demonstrates how to analyze an image in VTEA with only seven m
 ## Step 1: Start VTEA...
 
 <table border="0"><tr><td>
-VTEA runs as a FIJI (ImageJ) plugin.  Once VTEA is <a href = "https://vtea.wiki/starting.html">installed</a>, select the VTEA menu <b>(Click #1)</b> and then "VTEA 1.1.6" <b>(Click #2)</b>.  The version number will change with ongoing updates.  
+VTEA runs as a FIJI (ImageJ) plugin.  Once VTEA is <a href = "{{ '/v1/getting-started/' | relative_url }}">installed</a>, select the VTEA menu <b>(Click #1)</b> and then "VTEA 1.1.6" <b>(Click #2)</b>.  The version number will change with ongoing updates.  
  </td></tr>
   <tr><td>
 <div align="center">
@@ -58,7 +66,7 @@ If no images are open in FIJI/ImageJ, use the open image button <img src="/vigne
 <table border="0"><tr><td>
 If the image quality is sufficient for segmentation, preprocessing can be skipped by selecting: <img src="/vignettes/7Click/step_2_process.png"
      alt="Process button"
-    style="float:center;width:80px;height:auto;"> <b>(Click #4)</b>. A <a href = "https://vtea.wiki/sketches.html#refining-image-processing">separate sketch</a> describes image processing and VTEA's functionality including combining image processing steps and previewing.
+    style="float:center;width:80px;height:auto;"> <b>(Click #4)</b>. A <a href = "{{ '/v1/tutorials/' | relative_url }}#refining-image-processing">separate sketch</a> describes image processing and VTEA's functionality including combining image processing steps and previewing.
  </td></tr>
    <tr><td><div align="center">
 
@@ -106,7 +114,7 @@ Two windows are used to setup segementation in VTEA, the settings window and, if
         
 <table border="0"><tr><td>
        
-Once the segmentation and measurements are made on each segmented nucleus, VTEA's MicroExplorer window opens with a scatter plot of the processed data.  In this scatter plot every dot represents a segmented cell.  Where the dot is ploted is dependent upon the measured features plotted on the two axes and set by the drop-down menus for **X**, **Y** and **Color** respectively.  <a href = "https://vtea.wiki/sketches.html#supervised-gating-visualization-and-labeling">Gating, quantitative analysis</a> and <a href = "https://vtea.wiki/sketches.html#unsupervised-classification-and-visualization">cell classification using machine learning</a> are covered in additional sketches.
+Once the segmentation and measurements are made on each segmented nucleus, VTEA's MicroExplorer window opens with a scatter plot of the processed data.  In this scatter plot every dot represents a segmented cell.  Where the dot is ploted is dependent upon the measured features plotted on the two axes and set by the drop-down menus for **X**, **Y** and **Color** respectively.  <a href = "{{ '/v1/tutorials/' | relative_url }}#supervised-gating-visualization-and-labeling">Gating, quantitative analysis</a> and <a href = "{{ '/v1/tutorials/' | relative_url }}#unsupervised-classification-and-visualization">cell classification using machine learning</a> are covered in additional sketches.
           
  </td></tr>       
  <tr><td><div align="center">

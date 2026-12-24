@@ -1,4 +1,14 @@
-<h1>Datasets</h1>
+---
+title: Datasets
+nav_order: 4
+permalink: /datasets/
+---
+
+# Datasets
+{: .no_toc }
+
+These image volumes are on Zenodo under a CC BY 4.0 licence.
+
 * TOC
 {:toc}
 -----
@@ -9,7 +19,7 @@
 ### Biopsy tissue 1
 <a href="https://doi.org/10.5281/zenodo.5816199"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.5816199.svg" alt="DOI"></a>
 
-This a small four channel confocal 3D volume.  The four fluorescence channels are, in order, DAPI, Phalloidin-A488, AQP2 and AQP1.  The volume contains a crosssection of a glomerulus, vessels and a field of proximal tubules, putative distal convoluted tubules and collecting duct.
+This a small four channel confocal 3D volume.  The four fluorescence channels are, in order, DAPI, Phalloidin-A488, AQP2 and AQP1.  The volume contains a cross-section of a glomerulus, vessels and a field of proximal tubules, putative distal convoluted tubules and collecting duct.
 
 <h4> Image file </h4>
 
@@ -23,21 +33,11 @@ This a small four channel confocal 3D volume.  The four fluorescence channels ar
 |Channels|4|
 |Reference|Woloshuk et al, Winfree et al|
 
-<h4> VTEA files </h4>
-
-|    Use   |    Filename   |
-|:------:|:------:|
-|Objects|XXXXXX.obx| 
-|Image|XXXXX.tif|   
-|Image processing|XXXXX.prc| 
-|Documentation|XXXX.txt|
-|Reference|Winfree et al|
-
 -----
 ### Biopsy tissue 2
 <a href="https://doi.org/10.5281/zenodo.5826144"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.5826144.svg" alt="DOI"></a>
 
-This is an image volume of a kidney biopsy collected with a cyclic multiplexed immunofluorescense approach, <a href = "https://pubmed.ncbi.nlm.nih.gov/30078711/">CODEX</a>.
+This is an image volume of a kidney biopsy collected with a cyclic multiplexed immunofluorescence approach, <a href = "https://pubmed.ncbi.nlm.nih.gov/30078711/">CODEX</a>.
 
 <h4> Image file </h4>
 
@@ -51,21 +51,11 @@ This is an image volume of a kidney biopsy collected with a cyclic multiplexed i
 |Channels|44|
 |Reference| Winfree et al|
 
-<h4> VTEA files </h4>
-
-|    Use   |    Filename   |
-|:------:|:------:|
-|Objects|XXXXXX.obx| 
-|Image|XXXXX.tif|   
-|Image processing|XXXXX.prc| 
-|Documentation|XXXX.txt|
-|Reference|Winfree et al|
-
 -----
 ### Nephrectomy tissue 1
 <a href="https://doi.org/10.5281/zenodo.5842108"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.5842108.svg" alt="DOI"></a>
 
-<p>This a large four channel confocal 3D volume orginally used to extract labeled nuclei in this <a href = "https://pubmed.ncbi.nlm.nih.gov/33252180/">publication.</a>  The four fluorescence channels are, in order, DAPI, XXXX, YYYY and ZZZZ.  The volume contains a broad crosssection of the cortex and outer medulla with glomeruli, vessels, tubules and immune cells.</p>
+<p>This a large four channel confocal 3D volume originally used to extract labeled nuclei in this <a href = "https://pubmed.ncbi.nlm.nih.gov/33252180/">publication.</a>  The four fluorescence channels are DAPI and antibodies for Nestin, CD45 and CD31.  The volume contains a broad cross-section of the cortex and outer medulla with glomeruli, vessels, tubules and immune cells.</p>
 
 <h4> Image file </h4>
 
@@ -74,20 +64,8 @@ This is an image volume of a kidney biopsy collected with a cyclic multiplexed i
 |Filename|Human_Kidney_Cortex_Mesoscale.tif| 
 |Size|14.4 GB|   
 |Modality|Confocal| 
-|Dimensions (pixels)| |
-|Dimensions (microns)|  |
 |Channels|4|
 |Reference|Woloshuk et al, Winfree et al|
-
-<h4> VTEA files </h4>
-
-|    Use   |    Filename   |
-|:------:|:------:|
-|Objects|XXXXXX.obx| 
-|Image|XXXXX.tif|   
-|Image processing|XXXXX.prc| 
-|Documentation|XXXX.txt|
-|Reference|Winfree et al|
 
 -----
 ### Nephrectomy tissue 2
@@ -106,18 +84,3 @@ This is an image volume of a kidney biopsy collected with a cyclic multiplexed i
 |Dimensions (microns)|921x1911x19|
 |Channels|8|
 |Reference|Woloshuk et al, Winfree et al|
-
-<h4> VTEA files </h4>
-
-|    Use   |    Filename   |
-|:------:|:------:|
-|Objects|XXXXXX.obx| 
-|Image|XXXXX.tif|   
-|Image processing|XXXXX.prc| 
-|Documentation|XXXX.txt|
-|Reference|Winfree et al|
-
-
-
-
-

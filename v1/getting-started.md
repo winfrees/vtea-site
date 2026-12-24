@@ -1,5 +1,11 @@
-## Getting Started
------
+---
+title: Getting Started
+parent: VTEA 1.x (Fiji)
+nav_order: 1
+permalink: /v1/getting-started/
+---
+
+# Getting Started
 
 ### Installation
 

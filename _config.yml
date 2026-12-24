@@ -1,6 +1,52 @@
-theme: jekyll-theme-cayman
+title: VTEA
+description: Volumetric Tissue Exploration and Analysis, a free tool for 3D tissue cytometry
+url: https://vtea.wiki
+baseurl: ""
 
-title: 'Volumetric Tissue Exploration and Analysis'
-description: 'ImageJ/FIJI plugin for 3D tissue cytometry and analysis'
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
+color_scheme: vtea
+permalink: pretty
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: Back to top
+nav_error_report: true
+mermaid:
+  version: "11.4.1"
 
+aux_links:
+  GitHub:
+    - https://github.com/winfrees/vtea-site
+
+exclude:
+  - README.md
+  - LICENSE
+  - scripts/
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+  # Every VTEA 1.x page carries a banner that says which version it describes.
+  - scope:
+      path: v1
+      type: pages
+    values:
+      layout: v1
+  # Old addresses. See _layouts/redirect.html.
+  - scope:
+      path: redirects
+      type: pages
+    values:
+      layout: redirect
+      nav_exclude: true
+      search_exclude: true
+      sitemap: false
