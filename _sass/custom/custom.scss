@@ -1,0 +1,46 @@
+.site-title {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.version-banner {
+  margin-bottom: 1.5rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 4px solid #b8741a;
+  background: #fdf5e9;
+}
+
+.versions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.version-card {
+  padding: 1.25rem;
+  border: 1px solid #d5dfe0;
+  border-radius: 6px;
+
+  h2 {
+    margin-top: 0;
+  }
+
+  .btn {
+    margin-bottom: 0.4rem;
+  }
+}
+
+.version-status {
+  font-weight: 600;
+  color: #1d6b3a;
+}
+
+.version-status-dev {
+  color: #8a5207;
+}
+
+// The 1.x tutorials set fixed image widths in their markup.
+.main-content img {
+  max-width: 100%;
+}

@@ -1,4 +1,12 @@
-<h2>Refining image processing</h2>
+---
+title: Refining image processing
+parent: Tutorials
+grand_parent: VTEA 1.x (Fiji)
+nav_order: 2
+permalink: /v1/tutorials/image-processing/
+---
+
+# Refining image processing
 
 <table border="0">   
       <tr><td><span style="font-weight:bold">Level</span></td><td>Introductory</td> </tr>
@@ -12,7 +20,7 @@ This short sketch demonstrates how to add, preview and customize image processin
 ## Step 1: Start VTEA...
 
 <table border="0"><tr><td>
-VTEA runs as a FIJI (ImageJ) plugin.  Once VTEA is <a href = "https://vtea.wiki/starting.html">installed</a>, select the VTEA menu and then "VTEA 1.1.6" .  The version number will change with ongoing updates.  
+VTEA runs as a FIJI (ImageJ) plugin.  Once VTEA is <a href = "{{ '/v1/getting-started/' | relative_url }}">installed</a>, select the VTEA menu and then "VTEA 1.1.6" .  The version number will change with ongoing updates.  
  </td></tr>
   <tr><td>
 <div align="center">
@@ -52,7 +60,7 @@ If no images are open in FIJI/ImageJ, use the open image button <img src="/vigne
 <p>Image processing steps can be added by selecting <img src="/vignettes/ImageProcessing/add.png"
      alt="add step"
     style="float:center;width:30px;height:auto;">.  Image processing steps are sequential and the position is given in the menu.</p>
-      <p>Image processing techniques are accessible from the drop down menu labeled, "Method".  The available techniques included are designed to correct technical errors (noise, attenuation of intensity with depth) or facilitate contrast (background subtraction).  The techniques can be expanded using <a href = "https://vtea.wiki/develop.html#use-the-barebones-vtea-plugin-project">VTEA's extensible framework </a>.</p>
+      <p>Image processing techniques are accessible from the drop down menu labeled, "Method".  The available techniques included are designed to correct technical errors (noise, attenuation of intensity with depth) or facilitate contrast (background subtraction).  The techniques can be expanded using <a href = "{{ '/v1/develop/' | relative_url }}#use-the-barebones-vtea-plugin-project">VTEA's extensible framework </a>.</p>
  </td></tr>
    <tr><td><div align="center">
 <img class="rounded"

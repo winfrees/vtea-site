@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>This page has moved</title>
+    <link rel="canonical" href="{{ page.to | absolute_url }}">
+    <!-- The script keeps the #section part of an old link, which a plain refresh loses. -->
+    <script>location.replace({{ page.to | relative_url | jsonify }} + location.search + location.hash);</script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ page.to | relative_url }}"></noscript>
+  </head>
+  <body>
+    <p>This page has moved to <a href="{{ page.to | relative_url }}">{{ page.to | absolute_url }}</a>.</p>
+  </body>
+</html>
